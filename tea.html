@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chai Adda ☕</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #efeeed;
+            color: #333;
+        }
+
+        header {
+            background: #6f4e37;
+            color: rgb(216, 215, 215);
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(174, 173, 173);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1544787219-7f47ccb76574') center/cover;
+            color: rgb(149, 145, 145);
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: rgb(174, 174, 174);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        button {
+            background: #6f4e37;
+            color: rgb(137, 134, 134);
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #333;
+            color: rgb(149, 143, 143);
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Chai Adda ☕</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Fresh Tea, Fresh Mood 🍃</h1>
+    <h5>made by </h5>
+    <h2>Rajanish kumar</h2>
+    <p>Best tea in town, made with love</p>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to <b>Chai Adda</b>! We serve fresh, hot, and delicious tea
+        made from premium tea leaves. Perfect place for friends and family.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+        <div class="card">
+            <h3>Masala Chai</h3>
+            <p>₹20</p>
+            <button onclick="order('Masala Chai')">Order</button>
+        </div>
+        <div class="card">
+            <h3>Ginger Tea</h3>
+            <p>₹25</p>
+            <button onclick="order('Ginger Tea')">Order</button>
+        </div>
+        <div class="card">
+            <h3>Green Tea</h3>
+            <p>₹30</p>
+            <button onclick="order('Green Tea')">Order</button>
+        </div>
+        <div class="card">
+            <h3>Elaichi Chai</h3>
+            <p>₹25</p>
+            <button onclick="order('Elaichi Chai')">Order</button>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Near Bus Stand, buxar</p>
+    <p>📞 +91 6299779828</p>
+</section>
+
+<footer>
+    <p>© 2026 Chai Adda | Made with ☕</p>
+</footer>
+
+<script>
+    function order(item) {
+        alert("You ordered: " + item + " ☕");
+    }
+</script>
+
+</body>
+</html>
